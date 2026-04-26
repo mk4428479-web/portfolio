@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus | Ultimate 3D Portfolio</title>
+    <link rel="stylesheet" href="./style.css">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        
+    </style>
+</head>
+<body>
+
+    <!-- PRELOADER -->
+    <div id="preloader">
+        <div class="loader-text">LOADING</div>
+        <div class="loader-bar"><div class="loader-progress"></div></div>
+    </div>
+
+    <!-- CUSTOM CURSOR -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- 3D BACKGROUND -->
+    <div id="canvas-container"></div>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="container" style="width:100%; display:flex; justify-content:space-between;">
+            <a href="#" class="logo">MUSKAN_DEVELOPER<span style="color:var(--primary)">.</span></a>
+            <ul class="nav-links">
+                <li><a href="#about" class="hover-trigger">About</a></li>
+                <li><a href="#services" class="hover-trigger">Services</a></li>
+                <li><a href="#work" class="hover-trigger">Work</a></li>
+                <li><a href="#contact" class="hover-trigger">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="container hero-content">
+            <span class="hero-subtitle">Creative Developer</span>
+            
+            <h1 class="hero-title">Digital <br> <span>Experiences</span></h1>
+            <p class="hero-desc">I craft immersive 3D web experiences and high-performance interfaces for forward-thinking brands.</p>
+            <a href="#work" class="btn-main hover-trigger">Explore Work</a>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text gsap-reveal">
+                    <div class="section-head">
+                        <h2>About Me</h2>
+                        <p>My Journey</p>
+                    </div>
+                    <p>I am a passionate frontend developer with a keen eye for design. I don't just write code; I create digital environments that tell a story. My journey began with simple HTML pages and has evolved into building complex WebGL applications.</p>
+                    <p>I believe in the power of the web to connect people and deliver unforgettable experiences. When I'm not coding, I'm exploring new design trends or optimizing 3D models.</p>
+                </div>
+                <div class="timeline gsap-reveal">
+                    <!-- Timeline Items -->
+                    <div class="timeline-item">
+                        <div class="date">2024 - Present</div>
+                        <h3> Frontend Developer</h3>
+                        <p>Leading the frontend team at TechCorp, implementing React and Three.js for visualization tools.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="date">2024 - 2026</div>
+                        <h3>Creative Developer</h3>
+                        <p>Worked at a digital agency building award-winning landing pages for global brands.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="date">2025 - 2026</div>
+                        <h3>Freelance Web Designer</h3>
+                        <p>Started my journey building websites for local businesses and startups.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS SECTION -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="2">0</span>
+                    <span class="stat-label">Years Exp.</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="13">0</span>
+                    <span class="stat-label">Projects</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="13">0</span>
+                    <span class="stat-label">Clients</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="07">0</span>
+                    <span class="stat-label">Awards</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services">
+        <div class="container">
+            <div class="section-head">
+                <h2>Services</h2>
+                <p>What I Offer</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card hover-trigger">
+                    <i class="fas fa-cube service-icon"></i>
+                    <h3>3D Web Development</h3>
+                    <p>Interactive 3D experiences using Three.js and WebGL that run smoothly in the browser.</p>
+                </div>
+                <div class="service-card hover-trigger">
+                    <i class="fas fa-code service-icon"></i>
+                    <h3>Frontend Developer</h3>
+                    <p>Clean, scalable code using React, Vue, or vanilla JS with a focus on performance.</p>
+                </div>
+                <div class="service-card hover-trigger">
+                    <i class="fas fa-pencil-ruler service-icon"></i>
+                    <h3>UI/UX Design</h3>
+                    <p>User-centric design with modern aesthetics, micro-interactions, and responsive layouts.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WORK SECTION -->
+    <section id="work">
+        <div class="container">
+            <div class="section-head">
+                <h2>Selected Work</h2>
+                <p>Recent Projects</p>
+            </div>
+            <div class="portfolio-grid">
+                <div class="project-card hover-trigger">
+                    <img src="./img5.png" class="project-img" alt="Project 1">
+                    <div class="project-overlay">
+                        <h3>Landing Page</h3>
+                        <p>3D Interactive design</p>
+                        <div class="tags">
+                            <span class="tag">Three.js</span>
+                            <span class="tag">React</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card hover-trigger">
+                    <img src="./img7.png" class="project-img" alt="Project 2">
+                    <div class="project-overlay">
+                        <h3>Educational website</h3>
+                        <p>Dashboard UI</p>
+                        <div class="tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Three.js</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card hover-trigger">
+                    <img src="./Screenshot 2026-03-30 000601.png" class="project-img" alt="Project 3">
+                    <div class="project-overlay">
+                        <h3>Calculator</h3>
+                        <p>clean UI with functionality</p>
+                        <div class="tags">
+                            <span class="tag">java script</span>
+                            <span class="tag">Html CSS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-head">
+                <h2>Get In Touch</h2>
+                <p>Let's Talk</p>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info gsap-reveal">
+                    <h3>Have a project idea?</h3>
+                    <p style="color:#aaa; margin-bottom:30px;">I'm available for freelance work and open to full-time opportunities.</p>
+                    
+                    <div class="contact-item">
+                        <div class="icon-box"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>mk4428479@gamil.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="icon-box"><i class="fas fa-phone"></i></div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+92 3198524385</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="icon-box"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Hyderabad Sindh, Pakistan</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form gsap-reveal" onsubmit="event.preventDefault(); alert('Message Sent Simulation!');">
+                    <div class="input-group">
+                        <input type="text" class="input-field" required>
+                        <label class="input-label">Your Name</label>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" class="input-field" required>
+                        <label class="input-label">Your Email</label>
+                    </div>
+                    <div class="input-group">
+                        <textarea class="input-field" required></textarea>
+                        <label class="input-label">Your Message</label>
+                    </div>
+                    <button class="submit-btn hover-trigger">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="socials">
+                <a href="#" class="hover-trigger"><i class="fab fa-github"></i></a>
+                <a href="#" class="hover-trigger"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="hover-trigger"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="hover-trigger"><i class="fab fa-dribbble"></i></a>
+            </div>
+            <p>&copy; 2026 Muskankhan  Portfolio. Built with Passion.</p>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <script>
+        // --- 1. CURSOR LOGIC ---
+        const cursorDot = document.querySelector('.cursor-dot');
+        const cursorOutline = document.querySelector('.cursor-outline');
+
+        window.addEventListener("mousemove", (e) => {
+            cursorDot.style.left = e.clientX + 'px';
+            cursorDot.style.top = e.clientY + 'px';
+            cursorOutline.animate({
+                left: e.clientX + 'px',
+                top: e.clientY + 'px'
+            }, { duration: 500, fill: "forwards" });
+        });
+
+        document.querySelectorAll('.hover-trigger').forEach(el => {
+            el.addEventListener('mouseenter', () => document.body.classList.add('hovering'));
+            el.addEventListener('mouseleave', () => document.body.classList.remove('hovering'));
+        });
+
+        // --- 2. THREE.JS SCENE (Background + Hero Object) ---
+        const initThree = () => {
+            const container = document.getElementById('canvas-container');
+            const scene = new THREE.Scene();
+            scene.fog = new THREE.FogExp2(0x030305, 0.0015);
+
+            const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
+            camera.position.z = 20;
+
+            const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
+            renderer.setSize(window.innerWidth, window.innerHeight);
+            renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+            container.appendChild(renderer.domElement);
+
+            // A. Background Particles (Stars)
+            const particlesGeometry = new THREE.BufferGeometry();
+            const particlesCount = 1500;
+            const posArray = new Float32Array(particlesCount * 3);
+            for(let i=0; i<particlesCount*3; i++) {
+                posArray[i] = (Math.random() - 0.5) * 100;
+            }
+            particlesGeometry.setAttribute('position', new THREE.BufferAttribute(posArray, 3));
+            const particlesMaterial = new THREE.PointsMaterial({
+                size: 0.05, color: 0x00f3ff, transparent: true, opacity: 0.8
+            });
+            const particlesMesh = new THREE.Points(particlesGeometry, particlesMaterial);
+            scene.add(particlesMesh);
+
+            // B. Hero Object (Wireframe Icosahedron)
+            const geoGeometry = new THREE.IcosahedronGeometry(6, 1);
+            const geoMaterial = new THREE.MeshBasicMaterial({ 
+                color: 0xbc13fe, 
+                wireframe: true,
+                transparent: true,
+                opacity: 0.3
+            });
+            const heroObj = new THREE.Mesh(geoGeometry, geoMaterial);
+            heroObj.position.x = 8; // Offset to right side
+            scene.add(heroObj);
+
+            // Mouse interaction
+            let mouseX = 0, mouseY = 0;
+            window.addEventListener('mousemove', (e) => {
+                mouseX = e.clientX / window.innerWidth - 0.5;
+                mouseY = e.clientY / window.innerHeight - 0.5;
+            });
+
+            const clock = new THREE.Clock();
+
+            const animate = () => {
+                const elapsedTime = clock.getElapsedTime();
+
+                // Rotate particles
+                particlesMesh.rotation.y = elapsedTime * 0.05;
+                particlesMesh.rotation.x = mouseY * 0.2;
+
+                // Rotate Hero Object
+                heroObj.rotation.x += 0.003;
+                heroObj.rotation.y += 0.005;
+                // Gentle float
+                heroObj.position.y = Math.sin(elapsedTime) * 0.5; 
+                
+                // Mouse interaction for hero object
+                heroObj.rotation.x += mouseY * 0.05;
+                heroObj.rotation.y += mouseX * 0.05;
+
+                renderer.render(scene, camera);
+                requestAnimationFrame(animate);
+            };
+
+            animate();
+
+            // Resize
+            window.addEventListener('resize', () => {
+                camera.aspect = window.innerWidth / window.innerHeight;
+                camera.updateProjectionMatrix();
+                renderer.setSize(window.innerWidth, window.innerHeight);
+            });
+        };
+        initThree();
+
+        // --- 3. GSAP ANIMATIONS ---
+        gsap.registerPlugin(ScrollTrigger);
+
+        // A. Preloader Exit
+        const tl = gsap.timeline();
+        tl.to(".loader-progress", { width: "100%", duration: 1.5, ease: "power2.inOut" })
+          .to("#preloader", { y: "-100%", duration: 1, ease: "power4.inOut", delay: 0.2 })
+          .to(".hero-subtitle", { opacity: 1, y: 0, duration: 0.8 }, "-=0.5")
+          .to(".hero-title", { opacity: 1, y: 0, duration: 1, ease: "power3.out" }, "-=0.6")
+          .to(".hero-desc", { opacity: 1, y: 0, duration: 0.8 }, "-=0.6")
+          .to(".btn-main", { opacity: 1, duration: 0.8 }, "-=0.4");
+
+        // B. General Reveal (About, Services, Contact)
+        gsap.utils.toArray('.gsap-reveal').forEach(element => {
+            gsap.fromTo(element, 
+                { opacity: 0, y: 50 },
+                {
+                    opacity: 1, y: 0, duration: 1,
+                    scrollTrigger: { trigger: element, start: "top 80%" }
+                }
+            );
+        });
+
+        // C. Stats Counter
+        gsap.utils.toArray('.stat-number').forEach(stat => {
+            const target = parseInt(stat.getAttribute('data-target'));
+            gsap.to(stat, {
+                innerHTML: target,
+                duration: 2,
+                snap: { innerHTML: 1 },
+                scrollTrigger: { trigger: stat, start: "top 85%" }
+            });
+        });
+
+        // D. Parallax on Sections
+        gsap.utils.toArray('section').forEach(section => {
+            gsap.to(section, {
+                backgroundPosition: `50% ${innerHeight / 2}px`,
+                ease: "none",
+                scrollTrigger: {
+                    trigger: section,
+                    scrub: true
+                }
+            });
+        });
+
+    </script>
+</body>
+</html>
